@@ -1,23 +1,23 @@
 kategori,scheme,n_query,R@1,R@5,R@10,mAP@10,catatan
 alat musik,grouped,3,66.67,100.0,100.0,83.33,n<30: jangan disimpulkan
-alat musik,random,4,25.0,100.0,100.0,62.5,n<30: jangan disimpulkan
-arsitektur/bangunan,grouped,241,59.75,85.06,92.95,70.69,
-arsitektur/bangunan,random,158,76.58,95.57,98.1,84.42,
-flora/fauna,grouped,59,74.58,91.53,94.92,81.41,
-flora/fauna,random,53,73.58,92.45,94.34,80.62,
-kuliner,grouped,479,35.7,68.48,81.21,49.36,
-kuliner,random,692,48.27,81.65,89.16,61.74,
-lain-lain,grouped,307,54.72,83.71,90.88,67.72,
-lain-lain,random,332,65.66,87.65,95.48,75.71,
-pakaian/tekstil,grouped,121,52.89,85.12,92.56,66.56,
-pakaian/tekstil,random,94,67.02,91.49,94.68,77.27,
-tarian,grouped,324,17.59,39.2,51.23,26.6,
-tarian,random,208,33.65,63.94,73.56,46.32,
-tempat/alam,grouped,180,69.44,90.56,96.67,78.99,
-tempat/alam,random,113,77.88,97.35,99.12,86.11,
-transportasi,grouped,31,90.32,96.77,96.77,93.55,
-transportasi,random,25,72.0,100.0,100.0,84.67,n<30: jangan disimpulkan
-upacara/ritual,grouped,20,40.0,70.0,75.0,53.33,n<30: jangan disimpulkan
-upacara/ritual,random,12,33.33,66.67,91.67,47.87,n<30: jangan disimpulkan
-wayang/seni,grouped,45,66.67,86.67,93.33,73.78,
-wayang/seni,random,119,64.71,94.12,95.8,76.62,
+alat musik,random,4,50.0,100.0,100.0,68.75,n<30: jangan disimpulkan
+arsitektur/bangunan,grouped,241,59.34,86.31,93.36,70.38,
+arsitektur/bangunan,random,158,79.11,97.47,98.1,86.53,
+flora/fauna,grouped,59,71.19,88.14,96.61,79.18,
+flora/fauna,random,53,75.47,92.45,96.23,82.23,
+kuliner,grouped,479,38.62,70.35,83.09,51.87,
+kuliner,random,692,50.87,79.91,90.61,63.36,
+lain-lain,grouped,307,54.07,84.69,91.21,66.92,
+lain-lain,random,332,66.87,87.35,95.48,76.08,
+pakaian/tekstil,grouped,121,58.68,85.95,95.04,70.29,
+pakaian/tekstil,random,94,65.96,92.55,95.74,77.1,
+tarian,grouped,324,19.75,39.51,53.09,28.67,
+tarian,random,208,35.1,66.83,75.0,47.82,
+tempat/alam,grouped,180,67.78,94.44,97.22,78.58,
+tempat/alam,random,113,83.19,97.35,99.12,89.18,
+transportasi,grouped,31,80.65,96.77,96.77,88.71,
+transportasi,random,25,72.0,100.0,100.0,84.8,n<30: jangan disimpulkan
+upacara/ritual,grouped,20,45.0,70.0,85.0,56.89,n<30: jangan disimpulkan
+upacara/ritual,random,12,58.33,83.33,91.67,64.79,n<30: jangan disimpulkan
+wayang/seni,grouped,45,68.89,88.89,91.11,77.13,
+wayang/seni,random,119,70.59,95.8,96.64,80.75,

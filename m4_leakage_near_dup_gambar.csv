@@ -1,9 +1,9 @@
 val_image_id,train_image_id,cos_gambar,cos_caption,caption_val,caption_train
-svl_143496781,svl_141004060,0.984,0.8806,Tarian barong menceritakan tentang mitologis gambaran binatang yang me,Ini adalah tarian barong dari Bali
-svl_147562981,svl_147563360,0.9793,0.6036,tiga perempuan berdiri didepan gunung bromo,Pusung Gedhe atau biasa disebut sebagai Pasir Berbisik di Taman Nasion
-svl_147563235,svl_147563138,0.9633,1.0,"Relief candi prambanan, candi umat hindu","Relief candi prambanan, candi umat hindu"
-svl_143496874,svl_143496875,0.9622,0.9353,Pakaian batik Indonesia terbuat dari kain batik yang kaya akan makna b,"Baju batik berasal dari Indonesia, yang menggunakan kain batik yang di"
-svl_140084702,svl_140084699,0.9536,0.8576,Pose gagah dari para penari soreng sebelum pementasan dimulai.,Penari soreng dan Aryo penangsang yang sedang foro bersama sebelum pem
-svl_141004103,svl_141004102,0.9533,0.8354,Gerakan Besut yang dilakukan oleh para penari Jemparing.,Gerakan mengangkat busur panah yang sedang dilakukan oleh para penari 
-svl_140084768,svl_140084769,0.9497,0.8795,Posisi mengepakkan sayap yang dilakukan oleh ketiga penari Tari Kupu-K,Tari Kupu-Kupu yang sedang diperagakan oleh tiga orang.
-svl_140084571,svl_140084573,0.9472,0.8018,Posisi tanjak yang dilakukan oleh para penari gedruk buto saat pementa,"Gerakan serempak yang dilakukan oleh ketiga penari gedruk buto, keseni"
+svl_143496781,svl_141004060,0.9831,0.8809,Tarian barong menceritakan tentang mitologis gambaran binatang yang me,Ini adalah tarian barong dari Bali
+svl_147562981,svl_147563360,0.9785,0.6048,tiga perempuan berdiri didepan gunung bromo,Pusung Gedhe atau biasa disebut sebagai Pasir Berbisik di Taman Nasion
+svl_147563235,svl_147563138,0.9635,1.0,"Relief candi prambanan, candi umat hindu","Relief candi prambanan, candi umat hindu"
+svl_143496874,svl_143496875,0.962,0.9343,Pakaian batik Indonesia terbuat dari kain batik yang kaya akan makna b,"Baju batik berasal dari Indonesia, yang menggunakan kain batik yang di"
+svl_141004103,svl_141004102,0.9538,0.8339,Gerakan Besut yang dilakukan oleh para penari Jemparing.,Gerakan mengangkat busur panah yang sedang dilakukan oleh para penari 
+svl_140084702,svl_140084699,0.9537,0.8588,Pose gagah dari para penari soreng sebelum pementasan dimulai.,Penari soreng dan Aryo penangsang yang sedang foro bersama sebelum pem
+svl_140084768,svl_140084769,0.9483,0.8822,Posisi mengepakkan sayap yang dilakukan oleh ketiga penari Tari Kupu-K,Tari Kupu-Kupu yang sedang diperagakan oleh tiga orang.
+svl_140084571,svl_140084573,0.9476,0.8018,Posisi tanjak yang dilakukan oleh para penari gedruk buto saat pementa,"Gerakan serempak yang dilakukan oleh ketiga penari gedruk buto, keseni"

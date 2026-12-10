@@ -1,6 +1,31 @@
-metode,R@1,R@5,R@10,mAP@10
-Zero-shot,-9.56,-10.06,-10.83,-10.24
-Centering,-10.22,-14.53,-12.1,-11.68
-QB-Norm (Mult),-11.82,-15.19,-14.09,-12.83
-Dual Softmax,-9.72,-10.77,-9.17,-10.45
-Centering + Dual Softmax,-10.61,-11.66,-8.67,-10.75
+backbone,metode_m3,R@1,R@5,R@10,mAP@10
+Baseline M1,Centering,-2.65,-5.91,-7.02,-4.05
+Baseline M1,Centering + Dual Softmax,-1.77,-3.04,-5.08,-2.66
+Baseline M1,Dual Softmax,-0.88,-3.59,-4.31,-2.17
+Baseline M1,QB-Norm (Mult),-2.54,-5.08,-7.35,-3.84
+Baseline M1,Zero-shot,-0.72,-4.14,-5.64,-2.05
+EVA02-B-16 + Helsinki,Centering,-6.3,-8.51,-10.06,-7.47
+EVA02-B-16 + Helsinki,Centering + Dual Softmax,-6.63,-9.06,-9.78,-7.76
+EVA02-B-16 + Helsinki,Dual Softmax,-5.52,-8.34,-9.78,-7.05
+EVA02-B-16 + Helsinki,QB-Norm (Mult),-7.51,-11.77,-11.77,-8.98
+EVA02-B-16 + Helsinki,Zero-shot,-4.2,-7.79,-8.51,-5.5
+F3: MC2 B/32 + EVA02 (a=0.70),Centering,-11.93,-12.32,-12.49,-11.85
+F3: MC2 B/32 + EVA02 (a=0.70),Centering + Dual Softmax,-11.38,-11.38,-9.45,-11.26
+F3: MC2 B/32 + EVA02 (a=0.70),Dual Softmax,-10.83,-10.83,-8.67,-10.63
+F3: MC2 B/32 + EVA02 (a=0.70),QB-Norm (Mult),-12.32,-15.75,-13.15,-13.08
+F3: MC2 B/32 + EVA02 (a=0.70),Zero-shot,-8.51,-8.62,-8.95,-8.67
+F4: MC2 B/16 + EVA02 (a=0.70),Centering,-11.05,-12.43,-12.49,-12.08
+F4: MC2 B/16 + EVA02 (a=0.70),Centering + Dual Softmax,-12.1,-10.44,-8.29,-11.39
+F4: MC2 B/16 + EVA02 (a=0.70),Dual Softmax,-11.82,-10.11,-8.4,-11.03
+F4: MC2 B/16 + EVA02 (a=0.70),QB-Norm (Mult),-13.37,-14.7,-13.87,-13.72
+F4: MC2 B/16 + EVA02 (a=0.70),Zero-shot,-9.61,-9.01,-10.5,-9.64
+MetaCLIP 2 B/16,Centering,-10.5,-14.81,-11.44,-11.76
+MetaCLIP 2 B/16,Centering + Dual Softmax,-10.77,-11.66,-9.06,-10.81
+MetaCLIP 2 B/16,Dual Softmax,-9.89,-10.77,-9.39,-10.58
+MetaCLIP 2 B/16,QB-Norm (Mult),-12.15,-14.81,-13.81,-12.87
+MetaCLIP 2 B/16,Zero-shot,-9.23,-10.0,-10.77,-10.06
+MetaCLIP 2 B/32,Centering,-10.33,-11.33,-12.21,-11.18
+MetaCLIP 2 B/32,Centering + Dual Softmax,-10.66,-11.55,-10.99,-10.85
+MetaCLIP 2 B/32,Dual Softmax,-7.85,-11.99,-10.33,-9.51
+MetaCLIP 2 B/32,QB-Norm (Mult),-11.16,-14.53,-12.98,-12.2
+MetaCLIP 2 B/32,Zero-shot,-7.24,-8.62,-8.29,-7.85

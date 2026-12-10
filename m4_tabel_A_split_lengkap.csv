@@ -1,0 +1,61 @@
+backbone,metode_m3,scheme,sifat,R@1,R@5,R@10,mAP@10
+Baseline M1,Zero-shot,random,Induktif,15.30 ± 2.23,34.81 ± 3.03,44.92 ± 2.99,23.65 ± 2.19
+Baseline M1,Zero-shot,grouped,Induktif,14.59 ± 5.30,30.66 ± 9.86,39.28 ± 11.95,21.59 ± 7.22
+Baseline M1,Centering,random,Induktif,18.95 ± 2.73,38.07 ± 2.80,48.18 ± 3.17,27.15 ± 2.35
+Baseline M1,Centering,grouped,Induktif,16.30 ± 5.65,32.15 ± 10.44,41.16 ± 12.79,23.10 ± 7.34
+Baseline M1,QB-Norm (Mult),random,Induktif,19.28 ± 2.06,38.73 ± 3.21,48.67 ± 3.31,27.55 ± 2.23
+Baseline M1,QB-Norm (Mult),grouped,Induktif,16.74 ± 6.35,33.65 ± 8.90,41.33 ± 12.29,23.71 ± 7.34
+Baseline M1,Dual Softmax,random,Transduktif,19.89 ± 3.00,38.78 ± 3.33,48.18 ± 3.39,27.99 ± 2.85
+Baseline M1,Dual Softmax,grouped,Transduktif,19.01 ± 6.48,35.19 ± 9.86,43.87 ± 11.84,25.82 ± 7.80
+Baseline M1,Centering + Dual Softmax,random,Transduktif,20.66 ± 2.51,39.28 ± 3.95,48.95 ± 2.59,28.76 ± 2.76
+Baseline M1,Centering + Dual Softmax,grouped,Transduktif,18.90 ± 7.11,36.24 ± 10.00,43.87 ± 11.67,26.10 ± 8.19
+MetaCLIP 2 B/32,Zero-shot,random,Induktif,38.56 ± 4.17,65.19 ± 3.66,76.19 ± 4.15,50.07 ± 4.16
+MetaCLIP 2 B/32,Zero-shot,grouped,Induktif,31.33 ± 9.56,56.57 ± 10.15,67.90 ± 9.39,42.22 ± 9.50
+MetaCLIP 2 B/32,Centering,random,Induktif,44.97 ± 3.40,73.70 ± 4.20,83.37 ± 2.97,57.33 ± 3.31
+MetaCLIP 2 B/32,Centering,grouped,Induktif,34.64 ± 8.09,62.38 ± 11.98,71.16 ± 11.46,46.15 ± 9.70
+MetaCLIP 2 B/32,QB-Norm (Mult),random,Induktif,46.69 ± 4.80,75.75 ± 4.51,85.75 ± 2.60,58.87 ± 4.33
+MetaCLIP 2 B/32,QB-Norm (Mult),grouped,Induktif,35.52 ± 8.08,61.22 ± 12.48,72.76 ± 11.56,46.67 ± 9.22
+MetaCLIP 2 B/32,Dual Softmax,random,Transduktif,48.73 ± 3.86,79.78 ± 4.50,88.29 ± 3.35,61.82 ± 3.50
+MetaCLIP 2 B/32,Dual Softmax,grouped,Transduktif,40.88 ± 8.97,67.79 ± 11.20,77.96 ± 10.41,52.31 ± 9.57
+MetaCLIP 2 B/32,Centering + Dual Softmax,random,Transduktif,50.22 ± 3.88,78.95 ± 4.28,89.39 ± 3.01,62.54 ± 3.35
+MetaCLIP 2 B/32,Centering + Dual Softmax,grouped,Transduktif,39.56 ± 8.65,67.40 ± 11.62,78.40 ± 10.38,51.68 ± 9.62
+MetaCLIP 2 B/16,Zero-shot,random,Induktif,46.46 ± 3.21,72.43 ± 2.66,82.76 ± 2.43,57.95 ± 2.93
+MetaCLIP 2 B/16,Zero-shot,grouped,Induktif,37.24 ± 10.15,62.43 ± 12.30,71.99 ± 11.74,47.90 ± 10.96
+MetaCLIP 2 B/16,Centering,random,Induktif,51.99 ± 3.95,80.28 ± 2.43,87.18 ± 2.36,63.65 ± 3.04
+MetaCLIP 2 B/16,Centering,grouped,Induktif,41.49 ± 11.29,65.47 ± 14.19,75.75 ± 13.01,51.89 ± 11.92
+MetaCLIP 2 B/16,QB-Norm (Mult),random,Induktif,54.92 ± 3.80,81.77 ± 2.26,89.67 ± 2.20,66.17 ± 3.00
+MetaCLIP 2 B/16,QB-Norm (Mult),grouped,Induktif,42.76 ± 10.15,66.96 ± 12.09,75.86 ± 11.90,53.30 ± 10.90
+MetaCLIP 2 B/16,Dual Softmax,random,Transduktif,55.91 ± 2.91,84.20 ± 3.49,91.22 ± 2.94,67.98 ± 2.48
+MetaCLIP 2 B/16,Dual Softmax,grouped,Transduktif,46.02 ± 10.56,73.43 ± 12.41,81.82 ± 10.58,57.40 ± 11.03
+MetaCLIP 2 B/16,Centering + Dual Softmax,random,Transduktif,57.13 ± 4.38,84.81 ± 3.57,91.16 ± 3.00,68.61 ± 3.54
+MetaCLIP 2 B/16,Centering + Dual Softmax,grouped,Transduktif,46.35 ± 11.40,73.15 ± 11.83,82.10 ± 11.02,57.80 ± 11.40
+EVA02-B-16 + Helsinki,Zero-shot,random,Induktif,31.27 ± 1.85,55.86 ± 2.39,67.24 ± 2.63,41.84 ± 2.08
+EVA02-B-16 + Helsinki,Zero-shot,grouped,Induktif,27.07 ± 6.76,48.07 ± 10.85,58.73 ± 10.69,36.35 ± 7.81
+EVA02-B-16 + Helsinki,Centering,random,Induktif,34.75 ± 2.39,59.12 ± 2.51,70.28 ± 2.78,45.20 ± 2.05
+EVA02-B-16 + Helsinki,Centering,grouped,Induktif,28.45 ± 7.70,50.61 ± 10.86,60.22 ± 10.63,37.73 ± 8.67
+EVA02-B-16 + Helsinki,QB-Norm (Mult),random,Induktif,36.02 ± 1.96,62.04 ± 3.02,72.32 ± 2.41,47.00 ± 1.96
+EVA02-B-16 + Helsinki,QB-Norm (Mult),grouped,Induktif,28.51 ± 7.55,50.28 ± 10.77,60.55 ± 10.63,38.02 ± 8.62
+EVA02-B-16 + Helsinki,Dual Softmax,random,Transduktif,36.35 ± 1.86,61.88 ± 2.81,72.71 ± 2.26,47.34 ± 1.79
+EVA02-B-16 + Helsinki,Dual Softmax,grouped,Transduktif,30.83 ± 7.33,53.54 ± 11.12,62.93 ± 9.81,40.29 ± 8.28
+EVA02-B-16 + Helsinki,Centering + Dual Softmax,random,Transduktif,37.07 ± 2.17,62.60 ± 2.76,72.76 ± 2.46,47.97 ± 1.94
+EVA02-B-16 + Helsinki,Centering + Dual Softmax,grouped,Transduktif,30.44 ± 9.05,53.54 ± 11.09,62.98 ± 10.43,40.21 ± 9.49
+F3: MC2 B/32 + EVA02 (a=0.70),Zero-shot,random,Induktif,42.87 ± 4.65,69.12 ± 3.74,79.89 ± 4.04,54.24 ± 3.92
+F3: MC2 B/32 + EVA02 (a=0.70),Zero-shot,grouped,Induktif,34.36 ± 7.88,60.50 ± 10.86,70.94 ± 9.27,45.57 ± 8.75
+F3: MC2 B/32 + EVA02 (a=0.70),Centering,random,Induktif,49.45 ± 4.14,76.08 ± 3.27,85.80 ± 3.13,60.82 ± 3.20
+F3: MC2 B/32 + EVA02 (a=0.70),Centering,grouped,Induktif,37.51 ± 9.65,63.76 ± 11.92,73.31 ± 11.30,48.96 ± 10.36
+F3: MC2 B/32 + EVA02 (a=0.70),QB-Norm (Mult),random,Induktif,50.88 ± 4.35,79.17 ± 4.63,88.23 ± 3.41,62.67 ± 3.84
+F3: MC2 B/32 + EVA02 (a=0.70),QB-Norm (Mult),grouped,Induktif,38.56 ± 8.65,63.43 ± 11.88,75.08 ± 10.96,49.60 ± 9.49
+F3: MC2 B/32 + EVA02 (a=0.70),Dual Softmax,random,Transduktif,54.14 ± 4.11,82.54 ± 3.35,90.00 ± 2.72,66.10 ± 3.32
+F3: MC2 B/32 + EVA02 (a=0.70),Dual Softmax,grouped,Transduktif,43.31 ± 9.45,71.71 ± 10.88,81.33 ± 9.31,55.46 ± 9.69
+F3: MC2 B/32 + EVA02 (a=0.70),Centering + Dual Softmax,random,Transduktif,54.20 ± 3.56,82.32 ± 3.43,90.11 ± 3.19,66.07 ± 2.98
+F3: MC2 B/32 + EVA02 (a=0.70),Centering + Dual Softmax,grouped,Transduktif,42.82 ± 9.23,70.94 ± 10.98,80.66 ± 9.51,54.81 ± 9.73
+F4: MC2 B/16 + EVA02 (a=0.70),Zero-shot,random,Induktif,49.50 ± 4.92,74.09 ± 2.22,83.76 ± 2.18,60.16 ± 3.72
+F4: MC2 B/16 + EVA02 (a=0.70),Zero-shot,grouped,Induktif,39.89 ± 9.58,65.08 ± 11.76,73.26 ± 11.53,50.52 ± 10.07
+F4: MC2 B/16 + EVA02 (a=0.70),Centering,random,Induktif,53.54 ± 2.65,80.33 ± 2.62,88.62 ± 3.23,65.00 ± 2.39
+F4: MC2 B/16 + EVA02 (a=0.70),Centering,grouped,Induktif,42.49 ± 9.88,67.90 ± 13.55,76.13 ± 12.88,52.92 ± 11.05
+F4: MC2 B/16 + EVA02 (a=0.70),QB-Norm (Mult),random,Induktif,56.69 ± 3.47,82.98 ± 2.98,90.72 ± 2.28,67.79 ± 2.89
+F4: MC2 B/16 + EVA02 (a=0.70),QB-Norm (Mult),grouped,Induktif,43.31 ± 9.67,68.29 ± 12.85,76.85 ± 12.78,54.07 ± 10.63
+F4: MC2 B/16 + EVA02 (a=0.70),Dual Softmax,random,Transduktif,59.34 ± 2.59,84.75 ± 2.47,91.66 ± 2.69,70.03 ± 2.14
+F4: MC2 B/16 + EVA02 (a=0.70),Dual Softmax,grouped,Transduktif,47.51 ± 11.31,74.64 ± 11.50,83.26 ± 10.38,58.99 ± 11.02
+F4: MC2 B/16 + EVA02 (a=0.70),Centering + Dual Softmax,random,Transduktif,59.61 ± 2.67,84.81 ± 3.08,91.88 ± 2.90,70.27 ± 2.38
+F4: MC2 B/16 + EVA02 (a=0.70),Centering + Dual Softmax,grouped,Transduktif,47.51 ± 11.16,74.36 ± 11.83,83.59 ± 10.52,58.88 ± 11.06

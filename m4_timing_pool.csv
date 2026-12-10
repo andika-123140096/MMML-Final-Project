@@ -1,0 +1,5 @@
+key,sumber,n_img,n_txt,dim,waktu_detik
+baseline,cache (pool_embeddings_baseline.npz),2347,2347,512,0.06
+mc2_b32,cache (pool_embeddings_mc2_b32.npz),2347,2347,512,0.09
+mc2_b16,cache (pool_embeddings_mc2_b16.npz),2347,2347,512,0.07
+eva02,cache (pool_embeddings_eva02_helsinki.npz),2347,2347,512,0.06

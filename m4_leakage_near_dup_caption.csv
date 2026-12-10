@@ -1,9 +1,9 @@
 val_image_id,train_image_id,cos_caption,caption_val,caption_train
-svl_142113168,svl_142113165,1.0,"Mie Gacoan, mie pedas populer di Indonesia","Mie Gacoan, mie pedas populer di Indonesia"
-svl_147562988,svl_147562986,1.0,Coto Makassar dengan kuah putih,Coto Makassar dengan kuah putih
-svl_143496626,svl_143496628,1.0,Barang-barang antik tradisional di pasar tradisional,Barang-barang antik tradisional di pasar tradisional
-svl_147770359,svl_147770358,1.0,"Monumen Solidaritas Asia Afrika adalah monumen yang terletak di Kota Bandung, Ja","Monumen Solidaritas Asia Afrika adalah monumen yang terletak di Kota Bandung, Ja"
 svl_147563465,svl_147563269,1.0,"Bakso, jenis bola daging yang lazim ditemukan pada masakan Indonesia","Bakso, jenis bola daging yang lazim ditemukan pada masakan Indonesia"
+svl_143496626,svl_143496628,1.0,Barang-barang antik tradisional di pasar tradisional,Barang-barang antik tradisional di pasar tradisional
 svl_147563401,svl_147563405,1.0,"Pantai Wohkudu, pantai yang terletak di antara dua tebing di pesisir selatan Pul","Pantai Wohkudu, pantai yang terletak di antara dua tebing di pesisir selatan Pul"
 svl_147563399,svl_147563405,1.0,"Pantai Wohkudu, pantai yang terletak di antara dua tebing di pesisir selatan Pul","Pantai Wohkudu, pantai yang terletak di antara dua tebing di pesisir selatan Pul"
-svl_147563385,svl_147563370,1.0,Taman Nasional Bromo Tengger Semeru,Taman Nasional Bromo Tengger Semeru
+svl_142113168,svl_142113165,1.0,"Mie Gacoan, mie pedas populer di Indonesia","Mie Gacoan, mie pedas populer di Indonesia"
+svl_147563431,svl_147563094,1.0,"Kompleks Candi Prambanan, candi umat hindu di Yogyakarta","Kompleks Candi Prambanan, candi umat hindu di Yogyakarta"
+svl_147770359,svl_147770358,1.0,"Monumen Solidaritas Asia Afrika adalah monumen yang terletak di Kota Bandung, Ja","Monumen Solidaritas Asia Afrika adalah monumen yang terletak di Kota Bandung, Ja"
+svl_147563235,svl_147563138,1.0,"Relief candi prambanan, candi umat hindu","Relief candi prambanan, candi umat hindu"

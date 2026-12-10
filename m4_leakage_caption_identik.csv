@@ -1,22 +1,22 @@
 val_image_id,train_image_id,caption_id,kategori_val,kategori_train,cos_gambar
-svl_142113168,svl_142113165,"Mie Gacoan, mie pedas populer di Indonesia",kuliner,kuliner,0.8063
-svl_143496626,svl_143496628,Barang-barang antik tradisional di pasar tradisional,lain-lain,lain-lain,0.8256
-svl_147562988,svl_147562986,Coto Makassar dengan kuah putih,lain-lain,lain-lain,0.8234
-svl_147563196,svl_147563198,"Desa adat Sade di Pulau Lombok, desa adat suku sasak yang masih mempertahankan rumah dan arsitektur tradisional suku sasak",pakaian/tekstil,pakaian/tekstil,0.7336
-svl_147563196,svl_147563199,"Desa adat Sade di Pulau Lombok, desa adat suku sasak yang masih mempertahankan rumah dan arsitektur tradisional suku sasak",pakaian/tekstil,pakaian/tekstil,0.7601
-svl_147563235,svl_147563138,"Relief candi prambanan, candi umat hindu",arsitektur/bangunan,arsitektur/bangunan,0.9633
-svl_147563385,svl_147563370,Taman Nasional Bromo Tengger Semeru,kuliner,kuliner,0.8863
-svl_147563385,svl_147563373,Taman Nasional Bromo Tengger Semeru,kuliner,kuliner,0.9039
-svl_147563399,svl_147563405,"Pantai Wohkudu, pantai yang terletak di antara dua tebing di pesisir selatan Pulau Jawa",tempat/alam,tempat/alam,0.8427
-svl_147563399,svl_147563406,"Pantai Wohkudu, pantai yang terletak di antara dua tebing di pesisir selatan Pulau Jawa",tempat/alam,tempat/alam,0.8699
-svl_147563399,svl_147563407,"Pantai Wohkudu, pantai yang terletak di antara dua tebing di pesisir selatan Pulau Jawa",tempat/alam,tempat/alam,0.7942
-svl_147563401,svl_147563405,"Pantai Wohkudu, pantai yang terletak di antara dua tebing di pesisir selatan Pulau Jawa",tempat/alam,tempat/alam,0.8233
-svl_147563401,svl_147563406,"Pantai Wohkudu, pantai yang terletak di antara dua tebing di pesisir selatan Pulau Jawa",tempat/alam,tempat/alam,0.6742
-svl_147563401,svl_147563407,"Pantai Wohkudu, pantai yang terletak di antara dua tebing di pesisir selatan Pulau Jawa",tempat/alam,tempat/alam,0.851
-svl_147563431,svl_147563094,"Kompleks Candi Prambanan, candi umat hindu di Yogyakarta",arsitektur/bangunan,arsitektur/bangunan,0.8888
-svl_147563431,svl_147563251,"Kompleks Candi Prambanan, candi umat hindu di Yogyakarta",arsitektur/bangunan,arsitektur/bangunan,0.8552
-svl_147563431,svl_147563252,"Kompleks Candi Prambanan, candi umat hindu di Yogyakarta",arsitektur/bangunan,arsitektur/bangunan,0.8718
-svl_147563431,svl_147563352,"Kompleks Candi Prambanan, candi umat hindu di Yogyakarta",arsitektur/bangunan,arsitektur/bangunan,0.876
-svl_147563431,svl_147563430,"Kompleks Candi Prambanan, candi umat hindu di Yogyakarta",arsitektur/bangunan,arsitektur/bangunan,0.6356
-svl_147563465,svl_147563269,"Bakso, jenis bola daging yang lazim ditemukan pada masakan Indonesia",kuliner,kuliner,0.7648
-svl_147770359,svl_147770358,"Monumen Solidaritas Asia Afrika adalah monumen yang terletak di Kota Bandung, Jawa Barat, untuk memperingati Konferensi Asia Afrika tahun 1955.",arsitektur/bangunan,arsitektur/bangunan,0.7189
+svl_142113168,svl_142113165,"Mie Gacoan, mie pedas populer di Indonesia",kuliner,kuliner,0.805
+svl_143496626,svl_143496628,Barang-barang antik tradisional di pasar tradisional,lain-lain,lain-lain,0.8238
+svl_147562988,svl_147562986,Coto Makassar dengan kuah putih,lain-lain,lain-lain,0.8222
+svl_147563196,svl_147563198,"Desa adat Sade di Pulau Lombok, desa adat suku sasak yang masih mempertahankan rumah dan arsitektur tradisional suku sasak",pakaian/tekstil,pakaian/tekstil,0.732
+svl_147563196,svl_147563199,"Desa adat Sade di Pulau Lombok, desa adat suku sasak yang masih mempertahankan rumah dan arsitektur tradisional suku sasak",pakaian/tekstil,pakaian/tekstil,0.759
+svl_147563235,svl_147563138,"Relief candi prambanan, candi umat hindu",arsitektur/bangunan,arsitektur/bangunan,0.9635
+svl_147563385,svl_147563370,Taman Nasional Bromo Tengger Semeru,kuliner,kuliner,0.8843
+svl_147563385,svl_147563373,Taman Nasional Bromo Tengger Semeru,kuliner,kuliner,0.9044
+svl_147563399,svl_147563405,"Pantai Wohkudu, pantai yang terletak di antara dua tebing di pesisir selatan Pulau Jawa",tempat/alam,tempat/alam,0.8459
+svl_147563399,svl_147563406,"Pantai Wohkudu, pantai yang terletak di antara dua tebing di pesisir selatan Pulau Jawa",tempat/alam,tempat/alam,0.8728
+svl_147563399,svl_147563407,"Pantai Wohkudu, pantai yang terletak di antara dua tebing di pesisir selatan Pulau Jawa",tempat/alam,tempat/alam,0.7976
+svl_147563401,svl_147563405,"Pantai Wohkudu, pantai yang terletak di antara dua tebing di pesisir selatan Pulau Jawa",tempat/alam,tempat/alam,0.8213
+svl_147563401,svl_147563406,"Pantai Wohkudu, pantai yang terletak di antara dua tebing di pesisir selatan Pulau Jawa",tempat/alam,tempat/alam,0.6718
+svl_147563401,svl_147563407,"Pantai Wohkudu, pantai yang terletak di antara dua tebing di pesisir selatan Pulau Jawa",tempat/alam,tempat/alam,0.8529
+svl_147563431,svl_147563094,"Kompleks Candi Prambanan, candi umat hindu di Yogyakarta",arsitektur/bangunan,arsitektur/bangunan,0.8904
+svl_147563431,svl_147563251,"Kompleks Candi Prambanan, candi umat hindu di Yogyakarta",arsitektur/bangunan,arsitektur/bangunan,0.8554
+svl_147563431,svl_147563252,"Kompleks Candi Prambanan, candi umat hindu di Yogyakarta",arsitektur/bangunan,arsitektur/bangunan,0.8726
+svl_147563431,svl_147563352,"Kompleks Candi Prambanan, candi umat hindu di Yogyakarta",arsitektur/bangunan,arsitektur/bangunan,0.8776
+svl_147563431,svl_147563430,"Kompleks Candi Prambanan, candi umat hindu di Yogyakarta",arsitektur/bangunan,arsitektur/bangunan,0.636
+svl_147563465,svl_147563269,"Bakso, jenis bola daging yang lazim ditemukan pada masakan Indonesia",kuliner,kuliner,0.7619
+svl_147770359,svl_147770358,"Monumen Solidaritas Asia Afrika adalah monumen yang terletak di Kota Bandung, Jawa Barat, untuk memperingati Konferensi Asia Afrika tahun 1955.",arsitektur/bangunan,arsitektur/bangunan,0.7188

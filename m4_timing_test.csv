@@ -1,0 +1,5 @@
+key,sumber,n_img,n_txt,dim,waktu_detik
+baseline,cache (test_embeddings_baseline.npz),416,181,512,0.01
+mc2_b32,cache (test_embeddings_mc2_b32.npz),416,181,512,0.01
+mc2_b16,cache (test_embeddings_mc2_b16.npz),416,181,512,0.01
+eva02,cache (test_embeddings_eva02_helsinki.npz),416,181,512,0.01
